@@ -1,0 +1,273 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+
+
+.logo {
+    height: 80px;
+    width: auto;
+    margin-right: 20px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    background: #429dff;
+    padding: 20px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    flex-grow: 1;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li {
+    margin: 1px 15px;
+}
+
+.navbar a {
+    position: relative;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 0px 23px;
+    display: inline-block;
+    transition: 0.3s;
+    z-index: 1;
+}
+
+.navbar a:hover {
+    background: #000000;
+    border-radius: 15px;
+    border: 2px solid rgb(0, 0, 0);
+}
+
+
+/* Log Out Button Style */
+.logout-btn {
+    position: relative;
+    display: inline-block;
+    margin: 15px;
+    padding: 10px 20px; /* تم تعديل الحجم ليتناسب مع Navbar */
+    text-align: center;
+    font-size: 16px; /* تم تعديل حجم الخط ليتناسب مع Navbar */
+    letter-spacing: 1px;
+    text-decoration: none;
+    color: #000000;
+    background: transparent;
+    cursor: pointer;
+    transition: ease-out 0.5s;
+    border: 2px solid #ffffff;
+    border-radius: 10px;
+    box-shadow: inset 0 0 0 0 #000000;
+    /* تنسيق إضافي لجعله داخل شريط التنقل */
+    height: fit-content;
+    margin-left: auto; /* مهم: لدفعه إلى أقصى اليمين */
+}
+
+.logout-btn:hover {
+    color: white;
+    box-shadow: inset 0 -100px 0 0 #000000;
+}
+
+.logout-btn:active {
+    transform: scale(0.9);
+}
+
+
+.section {
+    padding: 60px 15%;
+}
+
+.section h2 {
+    margin-bottom: 15px;
+    color: #003566;
+}
+
+.section p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+.footer {
+    background: #218dff;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+.dashboard {
+    padding: 20px;
+    background-color: #f4f4f4;
+   
+    
+    
+}
+.timetable {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+.timetable th {
+    background: #003566;
+    color: #fff;
+    padding: 12px;
+}
+
+.timetable td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+.timetable tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.timetable tr:hover {
+    background: #eef6ff;
+}
+.transcript-table {
+    width: 50%;
+    
+    margin: 20px 15 px 15 px 15 px ;
+    font-size: 18px;
+    text-align: left;
+}
+
+.transcript-table thead tr {
+    background-color: #003566;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.transcript-table th,
+.transcript-table td {
+    padding: 12px 15px 15px 15px;
+    border: 1px solid #ddd;
+}
+
+.transcript-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.transcript-table tbody tr:hover {
+    background-color: #eef6ff;
+}
+.hidden {
+    display: none;
+}
+.enroll-btn {
+    width: 6.5em;
+    height: 2.3em;
+    margin: 0.5em;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 0.625em;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    position: relative;
+    z-index: 1;
+    overflow: hidden
+}
+.enroll-btn:hover {
+    width: 6.5em;
+ height: 2.3em;
+ margin: 0.5em;
+ background: black;
+ color: white;
+ border: none;
+ border-radius: 0.625em;
+ font-size: 20px;
+ font-weight: bold;
+ cursor: pointer;
+ position: relative;
+ z-index: 1;
+ overflow: hidden
+}
+.enroll-btn::after{
+    content: "";
+    content: "";
+ background: rgb(54, 115, 221);
+ position: absolute;
+ z-index: -1;
+ left: -20%;
+ right: -20%;
+ top: 0;
+ bottom: 0;
+ transform: skewX(-45deg) scale(0, 1);
+ transition: all 0.5s;
+
+}
+.enroll-btn:hover::after {
+    transform: skewX(-45deg) scale(1, 1);
+ -webkit-transition: all 0.5s;
+ transition: all 0.5s;
+}
+
+/* ... (Keep all existing CSS) ... */
+
+/* New styles for Answers.php for better UX */
+.file-upload-label {
+    cursor: pointer;
+    background-color: #003566;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    display: inline-block;
+    transition: background-color 0.3s;
+    font-size: 16px; /* Adjust font size */
+    margin-right: 10px; /* Space between label and button */
+}
+
+.file-upload-label:hover {
+    background-color: #004580;
+}
+
+.submit-answer-btn {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-size: 16px; /* Adjust font size */
+}
+
+.submit-answer-btn:hover {
+    background-color: #1e7e34;
+}
+
+/* Styles for status messages in Answers.php */
+.submission-status {
+    margin: 10px 0;
+    padding: 8px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+.status-pending {
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeeba;
+}
+.status-submitted {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}

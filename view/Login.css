@@ -1,0 +1,98 @@
+#main-wrapper{
+    width: 500px;
+    margin: auto;
+    background: white;
+    padding: 5px;
+    border-radius: 5px;
+    border: 2px solid rgb(13, 34, 92);
+   
+}
+
+#form{
+   width: 450px;
+   margin: 0 auto;
+}
+ .inputvalues{
+   
+  color: rgb(0, 0, 0);
+  border: 2px solid #8707ff;
+  border-radius: 10px;
+  padding: 10px 25px;
+  background: transparent;
+    
+  margin: 5px;
+  width: 85%;
+ 
+}
+
+.inputvalues:active{
+   box-shadow: 2px 2px 15px #000000 inset;
+}
+
+
+ 
+
+ #login_btn {
+   margin: 10px;
+    background-color: blue;
+    padding: 5px;
+    color: rgb(255, 255, 255);
+    width: 94%;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;  }
+  
+
+
+
+
+ #register_btn {
+     margin: 10px;
+    background-color: rgb(11, 1, 56);
+    padding: 5px;
+    color: rgb(255, 255, 255);
+    width: 94%;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+ }
+
+ #sign_btn {
+    margin: 10px;
+    background-color: rgb(164, 4, 244);
+    padding: 5px;
+    color: rgb(255, 255, 255);
+    width: 94%;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+
+
+ }
+
+
+ #back_btn{
+    margin: 10px;
+    background-color: rgb(247, 148, 0);
+    padding: 5px;
+    color: rgb(0, 0, 0);
+    
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+
+
+
+ }
+
+
+
+
+ #header{
+  padding: 20px;
+  text-align: center;
+  background: #0011ff;
+  color: white;
+  font-size: 15px;
+ }
+

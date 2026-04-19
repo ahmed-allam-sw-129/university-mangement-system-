@@ -1,0 +1,26 @@
+<?php
+// Core/Database.php
+class Database {
+    private $host = 'localhost';
+    private $user = 'root';
+    private $pass = '';
+    private $db_name = 'fms_db'; 
+    public $conn;
+
+    public function __construct() {
+        $this->conn = @new mysqli($this->host, $this->user, $this->pass, $this->db_name);
+
+        if ($this->conn->connect_error) {
+            die("Connection failed: " . $this->conn->connect_error);
+        }
+        $this->conn->set_charset("utf8"); 
+    }
+
+    public function getConnection() {
+        return $this->conn;
+    }
+
+    public function closeConnection() {
+        $this->conn->close();
+    }
+}
