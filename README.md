@@ -1,4 +1,4 @@
-University Management System
+<h1>University Management System</h1>
 A comprehensive web-based platform designed to streamline academic operations for administrators, professors, and students. This project focuses on managing academic records, course registrations, and daily classroom interactions through a secure and user-friendly interface.
 
 Key Features
